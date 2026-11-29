@@ -1,0 +1,10 @@
+1. Fleet Average Mileage: 84400.00 km
+2. Cheapest Vehicle: Opel Astra | Fuel: PETROL | Age: 11 yrs | Odometer: 190000 km (17272.7 km/yr) | Final Price: 550,000
+3. Top Electric Vehicle (Kia EV6): Battery Capacity = 77 kWh, Average Annual Mileage = 15000.00 km/yr
+4. Total Fleet Inventory Value: 67,232,563
+5. Filtered Hybrid Inventory (Price <= Average Price of 6,723,256.30):
+   - Renault Zoe | Fuel: HYBRID | Age: 6 yrs | Odometer: 82000 km (13666.7 km/yr) | Final Price: 3,622,500 | Battery: 52 kWh | Heat Pump: Yes
+   - Nissan Leaf | Fuel: HYBRID | Age: 5 yrs | Odometer: 65000 km (13000.0 km/yr) | Final Price: 4,657,500 | Battery: 40 kWh | Heat Pump: No
+   - Toyota Corolla | Fuel: HYBRID | Age: 4 yrs | Odometer: 75000 km (18750.0 km/yr) | Final Price: 5,635,000
+6. Young Inventory Count (age < 5): 5
+7. Discount Simulation (10% off Kia EV6): Old Price = 17,333,663 -> New Final Price = 15,580,373
